@@ -47,9 +47,11 @@ export default function About() {
                 <div className="relative rounded-3xl overflow-hidden border border-zinc-800/50">
                   <img
                     src="/profile.png"
-                    alt="Bharath B — Full Stack Developer"
-                    className="w-full aspect-[4/5] object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700 animate-pulse-soft"
+                    alt="Bharath B — Full Stack Developer & Freelancer"
+                    className="w-full aspect-[4/5] object-cover transition-all duration-500"
                     loading="lazy"
+                    width="400"
+                    height="500"
                   />
                   {/* Overlay gradient */}
                   <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-60" />

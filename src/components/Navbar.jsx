@@ -158,6 +158,7 @@ export default function Navbar() {
                       : 'border-zinc-800 opacity-50 hover:opacity-100 hover:scale-110'
                   }`}
                   title={`Theme: ${t.name}`}
+                  aria-label={`Switch to ${t.name} color theme`}
                 />
               ))}
             </div>
@@ -181,6 +182,7 @@ export default function Navbar() {
               onClick={() => selectTheme((activeThemeIndex + 1) % themes.length)}
               className="p-2 text-zinc-400 hover:text-zinc-50 transition-colors"
               title="Next color theme"
+              aria-label="Cycle to next color theme"
             >
               <Palette size={18} className="text-accent-1 transition-colors duration-500" />
             </button>

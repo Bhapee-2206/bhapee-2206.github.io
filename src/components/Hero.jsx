@@ -69,8 +69,11 @@ export default function Hero() {
           </span>
         </motion.div>
 
-        {/* Main Heading */}
-        <motion.h1
+        {/* SEO Hidden H1 */}
+        <h1 className="sr-only">Bharath B — Full Stack Developer & Freelancer Portfolio | Chennai, India</h1>
+
+        {/* Main Heading (Visual H2) */}
+        <motion.h2
           initial={{ opacity: 0, y: 30, filter: 'blur(10px)' }}
           animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -82,8 +85,8 @@ export default function Hero() {
           <span className="gradient-text">experiences</span>
           <span className="text-zinc-50"> that</span>
           <br />
-          <span className="text-zinc-50">matter.</span>
-        </motion.h1>
+          <span className="text-zinc-55">matter.</span>
+        </motion.h2>
 
         {/* Subtitle */}
         <motion.p
